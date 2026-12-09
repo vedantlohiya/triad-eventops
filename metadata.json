@@ -1,0 +1,8 @@
+{
+  "name": "TRIAD — EventOps Intelligence",
+  "description": "AI event operations platform powered by three independent Gemini agents (Mastermind, Workhorse, and Devil's Advocate) with budget verification, schedule validation, and real revision loops.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
